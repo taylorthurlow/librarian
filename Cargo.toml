@@ -1,0 +1,11 @@
+[package]
+name = "librarian"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dialoguer = "0.11"
+console = "0.15"
+ctrlc = "3.4"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
